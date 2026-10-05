@@ -106,6 +106,7 @@ Activo — en mejora continua. Pull requests y sugerencias son bienvenidas.
 1. Crea una rama nueva: `git checkout -b feat/mi-ejemplo`.
 2. Haz tus cambios en la carpeta correspondiente.
 3. Abre un PR describiendo el objetivo.
+4. 
 
 ## Contacto
 
